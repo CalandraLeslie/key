@@ -1,0 +1,18 @@
+[0603/170344.918:ERROR:net\disk_cache\cache_util_win.cc:25] Unable to move the cache: Access is denied. (0x5)
+[0603/170344.919:ERROR:net\disk_cache\cache_util_win.cc:25] Unable to move the cache: Access is denied. (0x5)
+[0603/170344.930:ERROR:net\disk_cache\cache_util_win.cc:25] Unable to move the cache: Access is denied. (0x5)
+[0603/170344.935:ERROR:net\disk_cache\disk_cache.cc:284] Unable to create cache
+[0603/170344.936:ERROR:gpu\ipc\host\gpu_disk_cache.cc:737] Gpu Cache Creation failed: -2
+[0603/170344.936:ERROR:net\disk_cache\disk_cache.cc:284] Unable to create cache
+[0603/170344.936:ERROR:gpu\ipc\host\gpu_disk_cache.cc:737] Gpu Cache Creation failed: -2
+[0603/170344.937:ERROR:net\disk_cache\disk_cache.cc:284] Unable to create cache
+[0603/170344.937:ERROR:gpu\ipc\host\gpu_disk_cache.cc:737] Gpu Cache Creation failed: -2
+[0603/170345.540:WARNING:content\browser\btm\btm_database.cc:128] Failed to initialize the DIPS SQLite database.
+[0603/170346.913:WARNING:components\leveldb_proto\internal\leveldb_database.cc:124] Unable to open C:\Users\calan\OneDrive\Dokument\Skrivbord\Sweep-search\.playwright-indeed-profile\Default\shared_proto_db\metadata: IO error: C:\Users\calan\OneDrive\Dokument\Skrivbord\Sweep-search\.playwright-indeed-profile\Default\shared_proto_db\metadata/LOCK: Access denied. (ChromeMethodBFE: 15::LockFile::5)
+[0603/170348.939:WARNING:components\leveldb_proto\internal\leveldb_database.cc:124] Unable to open C:\Users\calan\OneDrive\Dokument\Skrivbord\Sweep-search\.playwright-indeed-profile\Default\shared_proto_db\metadata: IO error: C:\Users\calan\OneDrive\Dokument\Skrivbord\Sweep-search\.playwright-indeed-profile\Default\shared_proto_db\metadata/LOCK: Access denied. (ChromeMethodBFE: 15::LockFile::5)
+[0603/170350.286:INFO:CONSOLE:0] "Access to XMLHttpRequest at 'https://cloudflareinsights.com/cdn-cgi/rum' from origin 'https://se.indeed.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.", source: https://se.indeed.com/jobs?q=s%C3%A4kerhetsskyddsspecialist&l=Stockholms+l%C3%A4n&sort=date&start=0 (0)
+[0603/170350.951:WARNING:components\leveldb_proto\internal\leveldb_database.cc:124] Unable to open C:\Users\calan\OneDrive\Dokument\Skrivbord\Sweep-search\.playwright-indeed-profile\Default\shared_proto_db\metadata: IO error: C:\Users\calan\OneDrive\Dokument\Skrivbord\Sweep-search\.playwright-indeed-profile\Default\shared_proto_db\metadata/LOCK: Access denied. (ChromeMethodBFE: 15::LockFile::5)
+[0603/170352.980:WARNING:components\leveldb_proto\internal\leveldb_database.cc:124] Unable to open C:\Users\calan\OneDrive\Dokument\Skrivbord\Sweep-search\.playwright-indeed-profile\Default\shared_proto_db\metadata: IO error: C:\Users\calan\OneDrive\Dokument\Skrivbord\Sweep-search\.playwright-indeed-profile\Default\shared_proto_db\metadata/LOCK: Access denied. (ChromeMethodBFE: 15::LockFile::5)
+[0603/170512.440:ERROR:content\browser\network_service_instance_impl.cc:703] Network service crashed or was terminated, restarting service.
+[0603/170517.458:ERROR:content\browser\gpu\gpu_process_host.cc:999] GPU process exited unexpectedly: exit_code=-1073741510
+[0603/170517.459:WARNING:content\browser\gpu\gpu_process_host.cc:1441] The GPU process has crashed 1 time(s)

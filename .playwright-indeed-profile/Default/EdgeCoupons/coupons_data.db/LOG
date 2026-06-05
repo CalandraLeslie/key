@@ -1,0 +1,6 @@
+2026/06/05-09:29:41.857 4720 Reusing MANIFEST C:\Users\calan\OneDrive\Dokument\Skrivbord\Sweep-search\.playwright-indeed-profile\Default\EdgeCoupons/coupons_data.db/MANIFEST-000001
+2026/06/05-09:29:41.860 4720 Recovering log #39
+2026/06/05-09:29:41.861 4720 Reusing old log C:\Users\calan\OneDrive\Dokument\Skrivbord\Sweep-search\.playwright-indeed-profile\Default\EdgeCoupons/coupons_data.db/000039.log 
+2026/06/05-09:29:44.412 4034 Level-0 table #43: started
+2026/06/05-09:29:44.419 4034 Level-0 table #43: 682764 bytes OK
+2026/06/05-09:29:44.421 4034 Delete type=0 #39

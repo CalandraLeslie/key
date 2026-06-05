@@ -1,0 +1,35 @@
+VS CODE BROWSER SNAPSHOT SWEEP (rerun)
+Date: 2026-06-05
+Scope: All active project keywords (57) across Stockholm/Uppsala län
+Mode: No-login Indeed searches in VS Code browser, first-page capture counts
+
+TOTALS
+- Searches: 114
+- Successful pages: 110
+- Cloudflare/verification challenges: 4
+- Sign-in walls: 0
+- Errors: 0
+- Total first-page cards counted: 495
+
+BY LOCATION
+- Stockholms län, Sverige
+  - Searches: 57
+  - Successful: 55
+  - Challenges: 2
+  - Sign-in walls: 0
+  - Errors: 0
+  - Cards counted: 364
+
+- Uppsala län, Sverige
+  - Searches: 57
+  - Successful: 55
+  - Challenges: 2
+  - Sign-in walls: 0
+  - Errors: 0
+  - Cards counted: 131
+
+CHALLENGE/BLOCKED QUERIES
+- säkerhetsskyddsanalys (Stockholms län, Sverige)
+- krishantering (Stockholms län, Sverige)
+- säkerhetsskyddsanalys (Uppsala län, Sverige)
+- larmledning (Uppsala län, Sverige)

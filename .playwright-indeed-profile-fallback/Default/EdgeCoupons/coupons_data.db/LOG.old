@@ -1,0 +1,5 @@
+2026/06/05-09:19:13.527 1744 Creating DB C:\Users\calan\OneDrive\Dokument\Skrivbord\Sweep-search\.playwright-indeed-profile-fallback\Default\EdgeCoupons/coupons_data.db since it was missing.
+2026/06/05-09:19:13.602 1744 Reusing MANIFEST C:\Users\calan\OneDrive\Dokument\Skrivbord\Sweep-search\.playwright-indeed-profile-fallback\Default\EdgeCoupons/coupons_data.db/MANIFEST-000001
+2026/06/05-09:19:14.965 2a98 Level-0 table #5: started
+2026/06/05-09:19:14.975 2a98 Level-0 table #5: 682661 bytes OK
+2026/06/05-09:19:14.977 2a98 Delete type=0 #3

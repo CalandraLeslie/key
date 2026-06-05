@@ -1,0 +1,38 @@
+﻿node job-search.js --locations "Stockholms län, Sverige|Uppsala län, Sverige" --export --export-file "job-search-results-stockholm-uppsala-fast.txt" --fastnode job-search.js --locations "Stockholms län, Sverige|Uppsala län, Sverige" --export --export-file "job-search-results-stockholm-uppsala-fast.txt" --fast --no-google
+🔍 Multi-Source Job Search — Calandra Leslie
+   1 queries × 2 län · concurrency 2
+   external inputs: workbook=yes, jobs-list=yes, security-pdf=yes, cv-files=8
+   external extracted: applied=2304, role-terms=60, cv-terms=102, qualify-terms=120
+   query filter: säkerhetshandläggare
+   max queries: 1
+   locations: Stockholm/Uppsala only
+   posted within: r2592000
+   pages/query: 3
+   thresholds: qualify>=35%, cv>=10.0%
+   speed profile: safe
+   google-failure-mode: open
+   source: Google Web
+   mode: strict
+
+  ↗ Google web/company-career scan...
+  • Google Web mode: CSE API
+  • Bing RSS candidates: 10 for Säkerhetshandläggare (5944 chars)
+  • Google generic query jobs: 10/10 for Säkerhetshandläggare
+  ✓ Google Web fetched: 10 candidates
+
+  Deduplicated: 10 unique postings
+  In Stockholm/Uppsala län area: 10 postings
+  After exclusions: 10 postings
+  After relevance sweep: 0 postings
+
+  After applied-file exclusion: 0 postings
+
+  After qualification filter (>= 35%): 0 postings
+  After CV filter (>= 10.0%): 0 postings
+
+------------------------------------------------------------------------
+JOB SEARCH RESULTS  2026-05-17
+0 new / 0 applied
+------------------------------------------------------------------------
+
+------------------------------------------------------------------------

@@ -1,0 +1,55 @@
+{
+  "capturedAt": "2026-06-05T12:20:06.010Z",
+  "source": "VS Code built-in browser no-login search",
+  "location": "Stockholms län, Sverige",
+  "runs": [
+    {
+      "query": "säkerhet",
+      "count": 15,
+      "url": "https://se.indeed.com/jobs?q=s%C3%A4kerhet&l=Stockholms%20l%C3%A4n%2C%20Sverige&from=searchOnDesktopSerp",
+      "title": "200+ jobb som Säkerhet, anställning i Stockholms Län 5 juni 2026| Indeed"
+    },
+    {
+      "query": "väktare",
+      "count": 15,
+      "url": "https://se.indeed.com/jobs?q=v%C3%A4ktare&l=Stockholms%20l%C3%A4n%2C%20Sverige&from=searchOnDesktopSerp",
+      "title": "25+ jobb som Väktare, anställning i Stockholms Län 5 juni 2026| Indeed"
+    },
+    {
+      "query": "skyddsvakt",
+      "count": 13,
+      "url": "https://se.indeed.com/jobs?q=skyddsvakt&l=Stockholms%20l%C3%A4n%2C%20Sverige&from=searchOnDesktopSerp",
+      "title": "20 lediga jobb för Skyddsvakt i Stockholms Län - 5 juni 2026 | Indeed Sverige"
+    },
+    {
+      "query": "säkerhetssamordnare",
+      "count": 6,
+      "url": "https://se.indeed.com/jobs?q=s%C3%A4kerhetssamordnare&l=Stockholms%20l%C3%A4n%2C%20Sverige&from=searchOnDesktopSerp",
+      "title": "6 lediga jobb för Säkerhetssamordnare i Stockholms Län - 5 juni 2026 | Indeed Sverige"
+    },
+    {
+      "query": "beredskap",
+      "count": 15,
+      "url": "https://se.indeed.com/jobs?q=beredskap&l=Stockholms%20l%C3%A4n%2C%20Sverige&from=searchOnDesktopSerp",
+      "title": "100+ jobb som Beredskap, anställning i Stockholms Län 5 juni 2026| Indeed"
+    },
+    {
+      "query": "säkerhetschef",
+      "count": 12,
+      "url": "https://se.indeed.com/jobs?q=s%C3%A4kerhetschef&l=Stockholms%20l%C3%A4n%2C%20Sverige&from=searchOnDesktopSerp",
+      "title": "12 lediga jobb för Säkerhetschef i Stockholms Län - 5 juni 2026 | Indeed Sverige"
+    },
+    {
+      "query": "security",
+      "count": 0,
+      "url": "https://se.indeed.com/jobs?q=security&l=Stockholms%20l%C3%A4n%2C%20Sverige&from=searchOnDesktopSerp",
+      "title": "Just a moment..."
+    }
+  ],
+  "uniqueCount": 62,
+  "notes": [
+    "No-login search works for first-page captures.",
+    "Result volume is query-dependent.",
+    "Some queries may intermittently hit anti-bot/verification pages."
+  ]
+}

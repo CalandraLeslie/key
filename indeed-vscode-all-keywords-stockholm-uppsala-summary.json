@@ -1,0 +1,58 @@
+{
+  "capturedAt": "2026-06-05",
+  "source": "VS Code built-in browser",
+  "scope": "All active query keywords from job-search.js across Stockholm/Uppsala län",
+  "termsCount": 57,
+  "locations": [
+    "Stockholms län, Sverige",
+    "Uppsala län, Sverige"
+  ],
+  "stats": {
+    "Stockholms län, Sverige": {
+      "searches": 57,
+      "ok": 55,
+      "challenge": 2,
+      "signIn": 0,
+      "errors": 0,
+      "cards": 375
+    },
+    "Uppsala län, Sverige": {
+      "searches": 57,
+      "ok": 55,
+      "challenge": 2,
+      "signIn": 0,
+      "errors": 0,
+      "cards": 120
+    }
+  },
+  "totals": {
+    "searches": 114,
+    "ok": 110,
+    "challenge": 4,
+    "signIn": 0,
+    "errors": 0,
+    "cards": 495
+  },
+  "failedSamples": [
+    {
+      "query": "riskbedömning",
+      "location": "Stockholms län, Sverige",
+      "reason": "challenge"
+    },
+    {
+      "query": "bevakningscentral",
+      "location": "Stockholms län, Sverige",
+      "reason": "challenge"
+    },
+    {
+      "query": "riskanalys",
+      "location": "Uppsala län, Sverige",
+      "reason": "challenge"
+    },
+    {
+      "query": "realtime-övervakning",
+      "location": "Uppsala län, Sverige",
+      "reason": "challenge"
+    }
+  ]
+}

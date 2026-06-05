@@ -1,0 +1,21 @@
+{
+  "name": "search",
+  "version": "1.0.0",
+  "description": "",
+  "main": "linkedin-search.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "iconv-lite": "^0.7.2",
+    "mammoth": "^1.12.0",
+    "pdf-parse": "^2.4.5",
+    "pdf2json": "^4.0.3",
+    "playwright": "^1.60.0",
+    "xlsx": "^0.18.5"
+  }
+}

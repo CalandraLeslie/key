@@ -1,0 +1,244 @@
+﻿
+🔍 Multi-Source Job Search — Calandra Leslie
+   1 queries × 2 län · concurrency 6
+   external inputs: workbook=no, jobs-list=no, security-pdf=no, cv-files=0
+   external extracted: applied=0, role-terms=0, cv-terms=0, qualify-terms=0
+   query filter: säkerhetshandläggare
+   max queries: 1
+   locations: Stockholms län, Sverige | Uppsala län, Sverige
+   posted within: r2592000
+   pages/query: 2
+   thresholds: qualify>=35%, cv>=10.0%
+   speed profile: safe
+   google-safe: on (lower request pressure, fewer Google queries)
+   exclude-linkedin: on (dropping linkedin.com links from final + raw exports)
+   source: Jobbsafari + Chefsjobb + Platsbanken + Jobba statligt + Bing RSS + LedigaJobb + Jooble + Vakanser + Teamtailor + Kommunal + FMV
+   mode: strict
+
+  ↗ Jobbsafari sitemap scan...
+  ✓ Jobbsafari fetched: 16 candidates
+  ↗ Chefsjobb title sweep...
+  ✓ Chefsjobb fetched: 2437 candidates
+  ↗ Platsbanken API sweep...
+  ✓ Platsbanken fetched: 38 candidates
+    Sample Platsbanken jobs:
+      - Informationssäkerhetsspecialist | RISE Research Institutes of Sweden AB | Göteborg, Västra Götalands län | Mon Jun 01 2026 11:27:26 GMT+0200 (centraleuropeisk sommartid)
+      - Säkerhetssamordnare med fokus på beredskap | KUNGÄLVS KOMMUN | Kungälv, Västra Götalands län | Fri May 29 2026 10:22:10 GMT+0200 (centraleuropeisk sommartid)
+      - Säkerhetsprövningskonsult | Infinity IT Consulting AB | Stockholm, Stockholms län | Fri May 29 2026 10:09:05 GMT+0200 (centraleuropeisk sommartid)
+      - Säkerhetssamordnare | ESKILSTUNA KOMMUN | Eskilstuna, Södermanlands län | Fri May 29 2026 01:38:03 GMT+0200 (centraleuropeisk sommartid)
+      - Strängnäs Fastighets AB söker Brand- och säkerhetssamordnare | Strängnäs kommun | Strängnäs, Södermanlands län | Wed May 27 2026 17:30:04 GMT+0200 (centraleuropeisk sommartid)
+  ↗ Jobba statligt sweep...
+  ✓ Jobba statligt fetched: 10 candidates
+  ↗ Bing RSS scan...
+  • Bing RSS candidates: 10 for site:forsvarsmakten.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:offentligajobb.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:sakerhetsvarlden.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:jobb.fmv.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:statenssc.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:sakerhetspolisen.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:mcf.varbi.com säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:fhs.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:msb.varbi.com säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:mcf.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:foi.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:ekobrottsmyndigheten.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:migrationsverket.varbi.com säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:skatteverket.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:lansstyrelsen.varbi.com säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:regeringen.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:migrationsverket.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:skatteverket.varbi.com säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:forsakringskassan.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:solna.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:transportstyrelsen.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:jobba.stockholm säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:stockholmsstad.varbi.com säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:sollentuna.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:sundbyberg.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:vallentuna.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:danderyd.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:lidingo.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:taby.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:sigtuna.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:upplandsvasby.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:upplands-bro.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:ekero.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:nacka.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:jarfalla.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:osteraker.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:vaxholm.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:huddinge.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:varmdo.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:norrtalje.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:botkyrka.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:salem.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:haninge.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:sodertalje.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:tyreso.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:nynashamn.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:nykvarn.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:regionstockholm.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:uppsala.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:tierp.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:habo.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:enkoping.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:knivsta.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:alvkarleby.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:osthammar.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:regionuppsala.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:heby.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for site:lansstyrelsen.se säkerhetshandläggare Stockholms län (variants+paged)
+  • Bing RSS candidates: 10 for säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:statenssc.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:offentligajobb.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:forsvarsmakten.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:sakerhetsvarlden.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:jobb.fmv.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:msb.varbi.com säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:mcf.varbi.com säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:sakerhetspolisen.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:mcf.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:foi.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:fhs.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:ekobrottsmyndigheten.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:migrationsverket.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:lansstyrelsen.varbi.com säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:regeringen.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:migrationsverket.varbi.com säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:skatteverket.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:skatteverket.varbi.com säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:forsakringskassan.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:transportstyrelsen.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:jobba.stockholm säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:stockholmsstad.varbi.com säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:solna.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:sundbyberg.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:sollentuna.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:taby.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:vallentuna.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:lidingo.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:danderyd.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:sigtuna.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:jarfalla.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 20 for site:upplands-bro.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:upplandsvasby.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:ekero.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:nacka.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:varmdo.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:osteraker.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:norrtalje.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:huddinge.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:vaxholm.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:botkyrka.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:haninge.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:salem.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:nykvarn.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:tyreso.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:nynashamn.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:sodertalje.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:regionstockholm.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:uppsala.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:enkoping.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:tierp.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:knivsta.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:habo.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:alvkarleby.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:osthammar.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:regionuppsala.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:lansstyrelsen.se säkerhetshandläggare Uppsala län (variants+paged)
+  • Bing RSS candidates: 10 for site:heby.se säkerhetshandläggare Uppsala län (variants+paged)
+  ✓ Bing RSS fetched: 9 candidates
+  LinkedIn URL exclusion (non-job pages removed): 2510→2510
+  Total fetched candidates (all sweeps, pre-dedupe): 2510
+  LinkedIn URL exclusion (deduped pool): 2510→2510
+
+  Deduplicated: 2510 unique postings
+  Raw candidates within posted window: 61
+  After posted-within filter: 61 postings (2449 removed)
+  In Stockholm/Uppsala län area: 32 postings
+  After exclusions: 29 postings
+  After relevance sweep: 17 postings
+
+  After applied-file exclusion: 17 postings
+
+  After qualification filter (>= 35%): 17 postings
+  After CV filter (>= 10.0%): 17 postings
+
+------------------------------------------------------------------------
+JOB SEARCH RESULTS  2026-06-02
+17 new / 0 applied
+------------------------------------------------------------------------
+
+[NEW]  Totalförsvarets Forskningsinstitut, Foi Säkerhetsskyddshandläggare
+  SORUNDA, Stockholms län  ·  13 dagar sedan  ·  Källa: Platsbanken
+  Matchade sökord: säkerhetshandläggare
+
+[NEW]  Fortifikationsverket Säkerhetssamordnare – Stockholm
+  Stockholm, Stockholms län  ·  24 dagar sedan  ·  Källa: Platsbanken
+  Matchade sökord: säkerhetshandläggare
+
+[NEW]  Fortifikationsverket Säkerhetshandläggare – Stockholm
+  Stockholm, Stockholms län  ·  22 dagar sedan  ·  Källa: Platsbanken
+  Matchade sökord: säkerhetshandläggare
+
+[NEW]  Säkerhetspolisen Informationssäkerhetshandläggare
+  Solna, Stockholms län  ·  11 dagar sedan  ·  Källa: Platsbanken
+  Matchade sökord: säkerhetshandläggare
+
+[NEW]  Säkerhetspolisen Säkerhetsskyddsspecialist inom personalsäkerhet
+  Solna, Stockholms län  ·  12 dagar sedan  ·  Källa: Platsbanken
+  Matchade sökord: säkerhetshandläggare
+
+[NEW]  Säkerhetspolisen Säkerhetsskyddsspecialist inom personalsäkerhet
+  Stockholm  ·  8 dagar sedan  ·  Källa: Jobbsafari
+  Matchade sökord: 
+
+[NEW]  Jobway AB Säkerhetshandläggare
+  Stockholm  ·  6 dagar sedan  ·  Källa: Jobbsafari
+  Matchade sökord: säkerhetshandläggare
+
+[NEW]  Jobway AB Säkerhetshandläggare
+  Stockholm, Stockholms län  ·  6 dagar sedan  ·  Källa: Platsbanken
+  Matchade sökord: säkerhetshandläggare
+
+[NEW]  Kriminalvården Säkerhetshandläggare till Transportavdelningens kontor i Solna
+  Solna, Stockholms län  ·  18 dagar sedan  ·  Källa: Platsbanken
+  Matchade sökord: säkerhetshandläggare
+
+[NEW]  Kriminalvården Säkerhetshandläggare till Transportavdelningens kontor i Farsta
+  Farsta, Stockholms län  ·  18 dagar sedan  ·  Källa: Platsbanken
+  Matchade sökord: säkerhetshandläggare
+
+[NEW]  Regeringskansliet Säkerhetshandläggare Informationssäkerhet till Regeringskansliet
+  Stockholm, Stockholms län  ·  20 dagar sedan  ·  Källa: Platsbanken
+  Matchade sökord: säkerhetshandläggare
+
+[NEW]  Säkerhetspolisen Informationssäkerhetshandläggare
+  Solna  ·  11 dagar sedan  ·  Källa: Jobba statligt
+  Matchade sökord: säkerhetshandläggare
+
+[NEW]  Säkerhetspolisen Säkerhetsskyddsspecialist inom personalsäkerhet
+  Solna  ·  12 dagar sedan  ·  Källa: Jobba statligt
+  Matchade sökord: 
+
+[NEW]  Huddinge kommun Säkerhetssamordnare med fokus på brottsförebyggande arbete, Huddinge kommun
+  Huddinge, Stockholms län  ·  14 dagar sedan  ·  Källa: Platsbanken
+  Matchade sökord: säkerhetshandläggare
+
+[NEW]  Kriminalvården Säkerhetshandläggare till Transportavdelningens kontor i Solna
+  Solna  ·  18 dagar sedan  ·  Källa: Jobba statligt
+  Matchade sökord: säkerhetshandläggare
+
+[NEW]  Regeringskansliet Säkerhetshandläggare Informationssäkerhet till Regeringskansliet
+  Stockholm  ·  20 dagar sedan  ·  Källa: Jobba statligt
+  Matchade sökord: säkerhetshandläggare
+
+[NEW]  Fortifikationsverket Säkerhetshandläggare – Stockholm
+  Stockholm  ·  23 dagar sedan  ·  Källa: Jobba statligt
+  Matchade sökord: säkerhetshandläggare
+
+------------------------------------------------------------------------
+
+📄 Exported to job-search-results-nonlinkedin-sitesweep-quick.txt
+📄 Exported raw candidates to job-search-results-nonlinkedin-sitesweep-quick-raw.txt

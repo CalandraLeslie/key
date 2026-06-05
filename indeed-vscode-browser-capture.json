@@ -1,0 +1,104 @@
+{
+  "capturedAt": "2026-06-05",
+  "source": "VS Code built-in browser",
+  "query": "säkerhet",
+  "location": "Stockholms län, Sverige",
+  "status": {
+    "pagesCaptured": 2,
+    "totalCards": 15,
+    "blocked": true,
+    "blockReason": "Indeed redirected page 2 to sign-in wall (page-two-signin)."
+  },
+  "pages": [
+    {
+      "page": 1,
+      "url": "https://se.indeed.com/jobs?q=s%C3%A4kerhet&l=Stockholms+l%C3%A4n%2C+Sverige&vjk=a030d32d4221d858",
+      "title": "200+ jobb som Säkerhet, anställning i Stockholms Län 5 juni 2026| Indeed",
+      "count": 15,
+      "jobs": [
+        {
+          "title": "Junior konsult till bolag inom säkerhet, risk, krishantering",
+          "company": "React Risk Advisory Sweden AB",
+          "location": "114 31 Stockholm"
+        },
+        {
+          "title": "Väktare till Securus Säkerhet i Stockholm!",
+          "company": "Securus",
+          "location": "141 71 Segeltorp"
+        },
+        {
+          "title": "Utbildare inom Arbetsmiljö och Säkerhet",
+          "company": "Ecareer AB",
+          "location": "151 32 Södertälje"
+        },
+        {
+          "title": "Lärling",
+          "company": "Exista Säkerhet AB",
+          "location": "171 48 Solna"
+        },
+        {
+          "title": "Stationär Väktare",
+          "company": "Manison Control Center AB",
+          "location": "183 62 Täby"
+        },
+        {
+          "title": "Fysisk säkerhet och beredskapsansvarig",
+          "company": "Skandia",
+          "location": "Hybridarbete in Stockholm"
+        },
+        {
+          "title": "Servicetekniker inom brandskydd och säkerhet",
+          "company": "Brand & Utrymningskontroll i Sverige AB",
+          "location": "Stockholm"
+        },
+        {
+          "title": "Securus söker väktare för ronderande ambassadbevakning i Stockholm",
+          "company": "Securus",
+          "location": "141 71 Segeltorp"
+        },
+        {
+          "title": "Avarn Security söker dig som vill jobba som flygplatskontrollant på Arlanda",
+          "company": "Avarn Security",
+          "location": "Stockholm"
+        },
+        {
+          "title": "Väktare inom internationell trafik till Securitas Stockholm",
+          "company": "Securitas Sverige AB",
+          "location": "Stockholm"
+        },
+        {
+          "title": "Innesäljare inom brandskydd och säkerhet",
+          "company": "Brand & Utrymningskontroll i Sverige AB",
+          "location": "Stockholm"
+        },
+        {
+          "title": "Säkerhetstekniker Brand till Assemblin Säkerhet Stockholm",
+          "company": "Assemblin Caverion",
+          "location": "Stockholm"
+        },
+        {
+          "title": "Administrativ handläggare för säkerhet och beredskap",
+          "company": "Region Stockholm",
+          "location": "Stockholm"
+        },
+        {
+          "title": "PRISMA Security söker Ordningsvakter till Event & Evenemangsenheten",
+          "company": "Prisma Security AB",
+          "location": "Stockholm"
+        },
+        {
+          "title": "Säkerhetshandläggare till Transportavdelningens kontor i Solna",
+          "company": "Kriminalvården",
+          "location": "Solna"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "url": "https://secure.indeed.com/auth?...",
+      "title": "Logga in | Indeed-konton",
+      "count": 0,
+      "jobs": []
+    }
+  ]
+}

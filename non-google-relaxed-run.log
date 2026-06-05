@@ -1,0 +1,37 @@
+﻿
+🔍 Multi-Source Job Search — Calandra Leslie
+   42 queries × 2 län · concurrency 2
+   external inputs: workbook=yes, jobs-list=yes, security-pdf=yes, cv-files=9
+   external extracted: applied=2304, role-terms=60, cv-terms=114, qualify-terms=120
+   mode: security-focused queries
+   locations: Stockholm/Uppsala only
+   posted within: r2592000
+   pages/query: 3
+   thresholds: qualify>=25%, cv>=5.0%
+   speed profile: safe
+   capture-hits: on (CV gate relaxed)
+   output: strict + near-match sections
+   source: Jobbsafari + Indeed + Chefsjobb + Platsbanken + Monster + Karriar + Jobbet + StepStone + Careerjet + Academic Work + Randstad + Poolia + Bravura
+   mode: wide
+
+  ↗ Jobbsafari sitemap scan...
+  ✓ Jobbsafari fetched: 60 candidates
+  ↗ Indeed search scan...
+  ✓ Indeed fetched: 0 candidates
+  ↗ Chefsjobb title sweep...
+  ✓ Chefsjobb fetched: 184 candidates
+  ↗ Platsbanken API sweep...
+  ✓ Platsbanken fetched: 295 candidates
+  ↗ Monster.se search scan...
+  ✓ Monster fetched: 0 candidates
+  ↗ Karriar.se search scan...
+  ✓ Karriar fetched: 0 candidates
+  ↗ Jobbet.se search scan...
+  ✓ Jobbet fetched: 0 candidates
+  ↗ StepStone search scan...
+  ✓ StepStone fetched: 0 candidates
+  ↗ Careerjet API scan...
+  ✓ Careerjet fetched: 0 candidates
+  ↗ Academic Work search scan...
+  ✓ Academic Work fetched: 0 candidates
+  ↗ Randstad search scan...
